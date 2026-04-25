@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+html, body {
+  overflow-x: hidden;
+}
+/* Chrome, Safari */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+.no-scrollbar {
+  scrollbar-width: none;
+}
